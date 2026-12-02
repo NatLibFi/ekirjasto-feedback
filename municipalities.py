@@ -13,10 +13,10 @@ def indexed_municipalities():
     You can use index_to_email to reverse it
     """
     munis = []
-    i = 0
-    for email, muni in municipalities:
+    for i, (email, muni) in enumerate(municipalities):
+        if not email or not email.strip():
+            continue
         munis.append((i, muni))
-        i += 1
     return munis
 
 
