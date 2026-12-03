@@ -104,8 +104,8 @@ msgstr "Which type of material are you suggesting?"
 msgid "Select an item type"
 msgstr "Select an item type"
 
-msgid "A book"
-msgstr "A book"
+msgid "An e-book"
+msgstr "An e-book"
 
 msgid "An audiobook"
 msgstr "An audiobook"

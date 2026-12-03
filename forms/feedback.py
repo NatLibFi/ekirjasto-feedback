@@ -67,7 +67,7 @@ class FeedbackForm(FlaskForm):
         _("Which type of material are you suggesting?"),
         choices=[
             ("", _("Select an item type")),
-            ("book", _("A book")),
+            ("book", _("An e-book")),
             ("audiobook", _("An audiobook")),
             ("either", _("Either")),
             ("magazine", _("A magazine")),

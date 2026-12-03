@@ -111,8 +111,8 @@ msgstr "Minkä tyyppistä aineistoa ehdotat hankittavaksi?"
 msgid "Select an item type"
 msgstr "Valitse aineistotyyppi"
 
-msgid "A book"
-msgstr "Kirja"
+msgid "An e-book"
+msgstr "E-kirja"
 
 msgid "An audiobook"
 msgstr "Äänikirja"

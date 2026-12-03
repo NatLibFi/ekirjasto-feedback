@@ -112,8 +112,8 @@ msgstr "Vilken typ av material föreslår du att biblioteket köper in?"
 msgid "Select an item type"
 msgstr "Välj materialtyp"
 
-msgid "A book"
-msgstr "En bok"
+msgid "An e-book"
+msgstr "En e-bok"
 
 msgid "An audiobook"
 msgstr "En ljudbok"
