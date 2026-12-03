@@ -108,8 +108,12 @@ def get_municipalities():
 
 
 def indexed_municipalities():
-    """Return form choices using municipality codes as stable values."""
-    return [(item["code"], item["name"]) for item in get_municipalities()]
+    """Return municipalities that have an effective feedback recipient."""
+    return [
+        (item["code"], item["name"])
+        for item in get_municipalities()
+        if item["email"]
+    ]
 
 
 def municipality_for_code(code):
